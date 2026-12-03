@@ -129,7 +129,15 @@ All bits except the opcode must be zero.
 | BGT | 0111 | N/A |
 | JUMP | 1000 | N/A |
 | JAL | 1001 | N/A |
+| SRL  | 1010 | Separate opcode; no function field |
 | HALT | 1111 | N/A |
+
+**Special Encoding for SRL**
+
+The R-Type instruction format uses a 3-bit function field, which supports a maximum of eight unique operations. Since our ISA requires nine ALU operations, SRL is assigned a separate primary opcode, `1010`, instead of using the R-Type function field.
+
+SRL does not use the R-Type function field. The Control Unit recognizes opcode `1010` and generates ALU control code `1000`, which selects the Shift Right Logical operation in the ALU.
+
 
 Total supported instructions: 19.
 
