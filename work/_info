@@ -1,0 +1,43 @@
+m255
+K3
+13
+cModel Technology
+Z0 dD:\projects\16 Bit RISC V soft core processor\16BIT_RISCV_SOFTCORE
+valu
+Z1 I:06;:ZK`Y?8mBldUIAo0d2
+Z2 VDKBF]j;RB^R<3Ub:Z[KA82
+Z3 dD:\projects\16 Bit RISC V soft core processor\16BIT_RISCV_SOFTCORE
+Z4 w1796324064
+Z5 8rtl/alu.v
+Z6 Frtl/alu.v
+L0 1
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 o-work work -O0
+!i10b 1
+Z9 !s100 _IU_;UDWK[NCXHSSiCMV61
+!s85 0
+Z10 !s108 1796324099.570000
+Z11 !s107 rtl/alu.v|
+Z12 !s90 -reportprogress|300|-work|work|rtl/alu.v|
+!s101 -O0
+valu_tb
+!i10b 1
+!s100 b0^6XTXK[816HPM_4KCOi1
+IF[X1dOdGIlFg0E8Z0cmjM2
+VL;=kgzZ7GJ2Reg7Z1GkmR2
+R3
+w1796324059
+8testbench/alu_tb.v
+Ftestbench/alu_tb.v
+L0 3
+R7
+r1
+!s85 0
+31
+!s108 1796324099.792000
+!s107 testbench/alu_tb.v|
+!s90 -reportprogress|300|-work|work|testbench/alu_tb.v|
+!s101 -O0
+R8
