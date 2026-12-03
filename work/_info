@@ -41,41 +41,79 @@ Z21 !s90 -reportprogress|300|-work|work|testbench/alu_tb.v|
 !i10b 1
 !s85 0
 !s101 -O0
-vregister_file
-Z22 IZQI<H3ESEdfc[Ao]?Ee;A2
-Z23 VJLW@Qg7nk[:<2dOl^Ubj_0
+vimmediate_generator
+Z22 IJRZb0fzYcoOZ0eQ`mAk_b1
+Z23 VNoeiDkghcPT0_MH59jE<02
 R3
-Z24 w1796324508
-Z25 8rtl/register_file.v
-Z26 Frtl/register_file.v
+Z24 w1796324714
+Z25 8rtl/immediate_generator.v
+Z26 Frtl/immediate_generator.v
 L0 1
 R7
 r1
 31
 o-O0
 !i10b 1
-Z27 !s100 ;A11PzUj<Mifn@7zcWHNc2
+Z27 !s100 AKiW>8eO;?U;GnWXzVz^<2
 !s85 0
-Z28 !s108 1796324530.120000
-Z29 !s107 rtl/register_file.v|
-Z30 !s90 -reportprogress|300|rtl/register_file.v|
+Z28 !s108 1796324850.905000
+Z29 !s107 rtl/immediate_generator.v|
+Z30 !s90 -reportprogress|300|rtl/immediate_generator.v|
 !s101 -O0
-vregister_file_tb
+vimmediate_generator_tb
 !i10b 1
-!s100 Cdc0RJ8?^F?FGAkiA3iII0
-IN:k<YZc3BL]Y9T_O>fSXZ3
-VR6ACYM4@gZDlQl2?:SEBC3
+!s100 QALddR<]]fBzoz[CkCakF2
+IzcFd`SkJEb8QoHDb<RobC2
+V:_BVIU022GERF8<40Nh^h2
 R3
-w1796324517
-8testbench/register_file_tb.v
-Ftestbench/register_file_tb.v
+w1796324831
+8testbench/immediate_generator_tb.v
+Ftestbench/immediate_generator_tb.v
 L0 3
 R7
 r1
 !s85 0
 31
-!s108 1796324530.267000
-!s107 testbench/register_file_tb.v|
-!s90 -reportprogress|300|testbench/register_file_tb.v|
+!s108 1796324851.074000
+!s107 testbench/immediate_generator_tb.v|
+!s90 -reportprogress|300|testbench/immediate_generator_tb.v|
 !s101 -O0
 o-O0
+vregister_file
+Z31 IZQI<H3ESEdfc[Ao]?Ee;A2
+Z32 VJLW@Qg7nk[:<2dOl^Ubj_0
+R3
+Z33 w1796324508
+Z34 8rtl/register_file.v
+Z35 Frtl/register_file.v
+L0 1
+R7
+r1
+31
+o-O0
+Z36 !s100 ;A11PzUj<Mifn@7zcWHNc2
+Z37 !s108 1796324530.120000
+Z38 !s107 rtl/register_file.v|
+Z39 !s90 -reportprogress|300|rtl/register_file.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vregister_file_tb
+Z40 IN:k<YZc3BL]Y9T_O>fSXZ3
+Z41 VR6ACYM4@gZDlQl2?:SEBC3
+R3
+Z42 w1796324517
+Z43 8testbench/register_file_tb.v
+Z44 Ftestbench/register_file_tb.v
+L0 3
+R7
+r1
+31
+o-O0
+Z45 !s100 Cdc0RJ8?^F?FGAkiA3iII0
+Z46 !s108 1796324530.267000
+Z47 !s107 testbench/register_file_tb.v|
+Z48 !s90 -reportprogress|300|testbench/register_file_tb.v|
+!i10b 1
+!s85 0
+!s101 -O0
