@@ -41,269 +41,307 @@ Z21 !s90 -reportprogress|300|-work|work|testbench/alu_tb.v|
 !i10b 1
 !s85 0
 !s101 -O0
-vcontrol_unit
-Z22 Ie1fWF8]ENdSEHb1L[IND<3
-Z23 Vf;Se1PUSf>FimoJXZ=5E90
+vbranch_unit
+Z22 I54:zjfj7;7zV1ff2Fm=@M3
+Z23 V2YmH0NOJ2W<OJZ[hR2[820
 R3
-Z24 w1796326720
-Z25 8rtl/control_unit.v
-Z26 Frtl/control_unit.v
+Z24 w1796327114
+Z25 8rtl/branch_unit.v
+Z26 Frtl/branch_unit.v
 L0 1
 R7
 r1
 31
 o-O0
-Z27 !s100 <a39G3?IFPQA>MJfXz2dg0
-Z28 !s108 1796326778.779000
-Z29 !s107 rtl/control_unit.v|
-Z30 !s90 -reportprogress|300|rtl/control_unit.v|
+!i10b 1
+Z27 !s100 Y1dBBoS>=clY7ZhZJKlKk1
+!s85 0
+Z28 !s108 1796327163.394000
+Z29 !s107 rtl/branch_unit.v|
+Z30 !s90 -reportprogress|300|rtl/branch_unit.v|
+!s101 -O0
+vbranch_unit_tb
+!i10b 1
+!s100 H6UXS1[_3iX?261S6omh>1
+I>=X?9Wi2eRlYId1NeMPo<0
+VQ;b5n_^GL<fJz;]EkWi@42
+R3
+w1796327153
+8testbench/branch_unit_tb.v
+Ftestbench/branch_unit_tb.v
+L0 3
+R7
+r1
+!s85 0
+31
+!s108 1796327163.475000
+!s107 testbench/branch_unit_tb.v|
+!s90 -reportprogress|300|testbench/branch_unit_tb.v|
+!s101 -O0
+o-O0
+vcontrol_unit
+Z31 Ie1fWF8]ENdSEHb1L[IND<3
+Z32 Vf;Se1PUSf>FimoJXZ=5E90
+R3
+Z33 w1796326720
+Z34 8rtl/control_unit.v
+Z35 Frtl/control_unit.v
+L0 1
+R7
+r1
+31
+o-O0
+Z36 !s100 <a39G3?IFPQA>MJfXz2dg0
+Z37 !s108 1796326778.779000
+Z38 !s107 rtl/control_unit.v|
+Z39 !s90 -reportprogress|300|rtl/control_unit.v|
 !i10b 1
 !s85 0
 !s101 -O0
 vcontrol_unit_tb
-Z31 ISD;32_KQ6L]7^oU8EFF=;0
-Z32 V0fe_`n]a=8]g`ekH8PNmB1
+Z40 ISD;32_KQ6L]7^oU8EFF=;0
+Z41 V0fe_`n]a=8]g`ekH8PNmB1
 R3
-Z33 w1796326758
-Z34 8testbench/control_unit_tb.v
-Z35 Ftestbench/control_unit_tb.v
+Z42 w1796326758
+Z43 8testbench/control_unit_tb.v
+Z44 Ftestbench/control_unit_tb.v
 L0 3
 R7
 r1
 31
 o-O0
-Z36 !s100 O@Oe^bPeDeIHOXzTR`Tz61
-Z37 !s108 1796326784.007000
-Z38 !s107 testbench/control_unit_tb.v|
-Z39 !s90 -reportprogress|300|testbench/control_unit_tb.v|
+Z45 !s100 O@Oe^bPeDeIHOXzTR`Tz61
+Z46 !s108 1796326784.007000
+Z47 !s107 testbench/control_unit_tb.v|
+Z48 !s90 -reportprogress|300|testbench/control_unit_tb.v|
 !i10b 1
 !s85 0
 !s101 -O0
 vdata_memory
-Z40 Ik9^DV_L;Jc^^M`>ASlXRS2
-Z41 VzngVWj>7<9B;<XNifBm]W3
+Z49 Ik9^DV_L;Jc^^M`>ASlXRS2
+Z50 VzngVWj>7<9B;<XNifBm]W3
 R3
-Z42 w1796326920
-Z43 8rtl/data_memory.v
-Z44 Frtl/data_memory.v
+Z51 w1796326920
+Z52 8rtl/data_memory.v
+Z53 Frtl/data_memory.v
 L0 1
 R7
 r1
 31
 o-O0
+Z54 !s100 PelSIQOVC_5QhH;nPLzkl0
+Z55 !s108 1796326973.210000
+Z56 !s107 rtl/data_memory.v|
+Z57 !s90 -reportprogress|300|rtl/data_memory.v|
 !i10b 1
-Z45 !s100 PelSIQOVC_5QhH;nPLzkl0
 !s85 0
-Z46 !s108 1796326973.210000
-Z47 !s107 rtl/data_memory.v|
-Z48 !s90 -reportprogress|300|rtl/data_memory.v|
 !s101 -O0
 vdata_memory_tb
+Z58 IDn?R]n59Ee[fl>YF9GJ<72
+Z59 VHGU]GW_^j=:Eb2@X]aD1@1
+R3
+Z60 w1796326952
+Z61 8testbench/data_memory_tb.v
+Z62 Ftestbench/data_memory_tb.v
+L0 3
+R7
+r1
+31
+o-O0
+Z63 !s100 TEJHjImZm7c@;>1i:2JVI2
+Z64 !s108 1796326978.289000
+Z65 !s107 testbench/data_memory_tb.v|
+Z66 !s90 -reportprogress|300|testbench/data_memory_tb.v|
 !i10b 1
-!s100 TEJHjImZm7c@;>1i:2JVI2
-IDn?R]n59Ee[fl>YF9GJ<72
-VHGU]GW_^j=:Eb2@X]aD1@1
-R3
-w1796326952
-8testbench/data_memory_tb.v
-Ftestbench/data_memory_tb.v
-L0 3
-R7
-r1
 !s85 0
-31
-!s108 1796326978.289000
-!s107 testbench/data_memory_tb.v|
-!s90 -reportprogress|300|testbench/data_memory_tb.v|
 !s101 -O0
-o-O0
 vdecoder_tb
-Z49 !s100 Ad^B]XNAZV4]K97^O;Na71
-Z50 IkZe6o9<iJeUVCHHO5Jc681
-Z51 V=ka5g8LfkPkNOiWKG@ETE2
+Z67 !s100 Ad^B]XNAZV4]K97^O;Na71
+Z68 IkZe6o9<iJeUVCHHO5Jc681
+Z69 V=ka5g8LfkPkNOiWKG@ETE2
 R3
-Z52 w1796326028
-Z53 8testbench/decoder_tb.v
-Z54 Ftestbench/decoder_tb.v
+Z70 w1796326028
+Z71 8testbench/decoder_tb.v
+Z72 Ftestbench/decoder_tb.v
 L0 3
 R7
 r1
 31
-Z55 !s90 -reportprogress|300|testbench/decoder_tb.v|
+Z73 !s90 -reportprogress|300|testbench/decoder_tb.v|
 o-O0
-Z56 !s108 1796326173.208000
-Z57 !s107 testbench/decoder_tb.v|
+Z74 !s108 1796326173.208000
+Z75 !s107 testbench/decoder_tb.v|
 !i10b 1
 !s85 0
 !s101 -O0
 vimmediate_generator
-Z58 IJRZb0fzYcoOZ0eQ`mAk_b1
-Z59 VNoeiDkghcPT0_MH59jE<02
+Z76 IJRZb0fzYcoOZ0eQ`mAk_b1
+Z77 VNoeiDkghcPT0_MH59jE<02
 R3
-Z60 w1796324714
-Z61 8rtl/immediate_generator.v
-Z62 Frtl/immediate_generator.v
+Z78 w1796324714
+Z79 8rtl/immediate_generator.v
+Z80 Frtl/immediate_generator.v
 L0 1
 R7
 r1
 31
 o-O0
-Z63 !s100 AKiW>8eO;?U;GnWXzVz^<2
-Z64 !s108 1796324850.905000
-Z65 !s107 rtl/immediate_generator.v|
-Z66 !s90 -reportprogress|300|rtl/immediate_generator.v|
+Z81 !s100 AKiW>8eO;?U;GnWXzVz^<2
+Z82 !s108 1796324850.905000
+Z83 !s107 rtl/immediate_generator.v|
+Z84 !s90 -reportprogress|300|rtl/immediate_generator.v|
 !i10b 1
 !s85 0
 !s101 -O0
 vimmediate_generator_tb
-Z67 IzcFd`SkJEb8QoHDb<RobC2
-Z68 V:_BVIU022GERF8<40Nh^h2
+Z85 IzcFd`SkJEb8QoHDb<RobC2
+Z86 V:_BVIU022GERF8<40Nh^h2
 R3
-Z69 w1796324831
-Z70 8testbench/immediate_generator_tb.v
-Z71 Ftestbench/immediate_generator_tb.v
+Z87 w1796324831
+Z88 8testbench/immediate_generator_tb.v
+Z89 Ftestbench/immediate_generator_tb.v
 L0 3
 R7
 r1
 31
 o-O0
-Z72 !s100 QALddR<]]fBzoz[CkCakF2
-Z73 !s108 1796324851.074000
-Z74 !s107 testbench/immediate_generator_tb.v|
-Z75 !s90 -reportprogress|300|testbench/immediate_generator_tb.v|
+Z90 !s100 QALddR<]]fBzoz[CkCakF2
+Z91 !s108 1796324851.074000
+Z92 !s107 testbench/immediate_generator_tb.v|
+Z93 !s90 -reportprogress|300|testbench/immediate_generator_tb.v|
 !i10b 1
 !s85 0
 !s101 -O0
 vinstruction_decoder
-Z76 I?d<Ri[Jm^<;ZoE_;59H]C0
-Z77 VZe[`nZBQjPE=S^::JE?Ld0
+Z94 I?d<Ri[Jm^<;ZoE_;59H]C0
+Z95 VZe[`nZBQjPE=S^::JE?Ld0
 R3
-Z78 w1796326158
-Z79 8rtl/instruction_decoder.v
-Z80 Frtl/instruction_decoder.v
+Z96 w1796326158
+Z97 8rtl/instruction_decoder.v
+Z98 Frtl/instruction_decoder.v
 L0 1
 R7
 r1
 31
-Z81 !s90 -reportprogress|300|rtl/instruction_decoder.v|
+Z99 !s90 -reportprogress|300|rtl/instruction_decoder.v|
 o-O0
-Z82 !s100 bk6LddFm48DJmg]8GO^HV3
-Z83 !s108 1796326173.071000
-Z84 !s107 rtl/instruction_decoder.v|
+Z100 !s100 bk6LddFm48DJmg]8GO^HV3
+Z101 !s108 1796326173.071000
+Z102 !s107 rtl/instruction_decoder.v|
 !i10b 1
 !s85 0
 !s101 -O0
 vinstruction_memory
-Z85 !s100 k^leJ`kG2EI^FSIM;UF]X1
-Z86 IkYF>aWm1a87;AmDcQTQnH0
-Z87 VRl:l5>Ef:[_`EN`FnR9H:2
+Z103 !s100 k^leJ`kG2EI^FSIM;UF]X1
+Z104 IkYF>aWm1a87;AmDcQTQnH0
+Z105 VRl:l5>Ef:[_`EN`FnR9H:2
 R3
-Z88 w1796325181
-Z89 8rtl/instruction_memory.v
-Z90 Frtl/instruction_memory.v
+Z106 w1796325181
+Z107 8rtl/instruction_memory.v
+Z108 Frtl/instruction_memory.v
 L0 1
 R7
 r1
 31
-Z91 !s90 -reportprogress|300|rtl/instruction_memory.v|
+Z109 !s90 -reportprogress|300|rtl/instruction_memory.v|
 o-O0
-Z92 !s108 1796325810.144000
-Z93 !s107 rtl/instruction_memory.v|
+Z110 !s108 1796325810.144000
+Z111 !s107 rtl/instruction_memory.v|
 !i10b 1
 !s85 0
 !s101 -O0
 vinstruction_memory_tb
-Z94 !s100 b]4^h@>Uh_F;M8iNDbn`I2
-Z95 IE9A^bCZ?@UGK@jAa138:T3
-Z96 VL`_<I?MdO^Ah<Xf8i?GT:2
+Z112 !s100 b]4^h@>Uh_F;M8iNDbn`I2
+Z113 IE9A^bCZ?@UGK@jAa138:T3
+Z114 VL`_<I?MdO^Ah<Xf8i?GT:2
 R3
-Z97 w1796325235
-Z98 8testbench/instruction_memory_tb.v
-Z99 Ftestbench/instruction_memory_tb.v
+Z115 w1796325235
+Z116 8testbench/instruction_memory_tb.v
+Z117 Ftestbench/instruction_memory_tb.v
 L0 3
 R7
 r1
 31
-Z100 !s90 -reportprogress|300|testbench/instruction_memory_tb.v|
+Z118 !s90 -reportprogress|300|testbench/instruction_memory_tb.v|
 o-O0
-Z101 !s108 1796325810.320000
-Z102 !s107 testbench/instruction_memory_tb.v|
+Z119 !s108 1796325810.320000
+Z120 !s107 testbench/instruction_memory_tb.v|
 !i10b 1
 !s85 0
 !s101 -O0
 vprogram_counter
-Z103 I6l[^mAQLF@ffLMAR4fO3S3
-Z104 V74:Td2m`Ch:F`ZFQzUZPo0
+Z121 I6l[^mAQLF@ffLMAR4fO3S3
+Z122 V74:Td2m`Ch:F`ZFQzUZPo0
 R3
-Z105 w1796324991
-Z106 8rtl/program_counter.v
-Z107 Frtl/program_counter.v
+Z123 w1796324991
+Z124 8rtl/program_counter.v
+Z125 Frtl/program_counter.v
 L0 1
 R7
 r1
 31
 o-O0
-Z108 !s100 BZ@:ni;81b9W8;Z1Ggd>^1
-Z109 !s108 1796325051.943000
-Z110 !s107 rtl/program_counter.v|
-Z111 !s90 -reportprogress|300|rtl/program_counter.v|
+Z126 !s100 BZ@:ni;81b9W8;Z1Ggd>^1
+Z127 !s108 1796325051.943000
+Z128 !s107 rtl/program_counter.v|
+Z129 !s90 -reportprogress|300|rtl/program_counter.v|
 !i10b 1
 !s85 0
 !s101 -O0
 vprogram_counter_tb
-Z112 IZKXU`AlRzz^N;UXRVeH[M0
-Z113 V`l?Fz^4@?A:fhMRi2^TU=1
+Z130 IZKXU`AlRzz^N;UXRVeH[M0
+Z131 V`l?Fz^4@?A:fhMRi2^TU=1
 R3
-Z114 w1796325037
-Z115 8testbench/program_counter_tb.v
-Z116 Ftestbench/program_counter_tb.v
+Z132 w1796325037
+Z133 8testbench/program_counter_tb.v
+Z134 Ftestbench/program_counter_tb.v
 L0 3
 R7
 r1
 31
 o-O0
-Z117 !s100 M^fX8f[NnoAQT]><?LEA31
-Z118 !s108 1796325052.138000
-Z119 !s107 testbench/program_counter_tb.v|
-Z120 !s90 -reportprogress|300|testbench/program_counter_tb.v|
+Z135 !s100 M^fX8f[NnoAQT]><?LEA31
+Z136 !s108 1796325052.138000
+Z137 !s107 testbench/program_counter_tb.v|
+Z138 !s90 -reportprogress|300|testbench/program_counter_tb.v|
 !i10b 1
 !s85 0
 !s101 -O0
 vregister_file
-Z121 IZQI<H3ESEdfc[Ao]?Ee;A2
-Z122 VJLW@Qg7nk[:<2dOl^Ubj_0
+Z139 IZQI<H3ESEdfc[Ao]?Ee;A2
+Z140 VJLW@Qg7nk[:<2dOl^Ubj_0
 R3
-Z123 w1796324508
-Z124 8rtl/register_file.v
-Z125 Frtl/register_file.v
+Z141 w1796324508
+Z142 8rtl/register_file.v
+Z143 Frtl/register_file.v
 L0 1
 R7
 r1
 31
 o-O0
-Z126 !s100 ;A11PzUj<Mifn@7zcWHNc2
-Z127 !s108 1796324530.120000
-Z128 !s107 rtl/register_file.v|
-Z129 !s90 -reportprogress|300|rtl/register_file.v|
+Z144 !s100 ;A11PzUj<Mifn@7zcWHNc2
+Z145 !s108 1796324530.120000
+Z146 !s107 rtl/register_file.v|
+Z147 !s90 -reportprogress|300|rtl/register_file.v|
 !i10b 1
 !s85 0
 !s101 -O0
 vregister_file_tb
-Z130 IN:k<YZc3BL]Y9T_O>fSXZ3
-Z131 VR6ACYM4@gZDlQl2?:SEBC3
+Z148 IN:k<YZc3BL]Y9T_O>fSXZ3
+Z149 VR6ACYM4@gZDlQl2?:SEBC3
 R3
-Z132 w1796324517
-Z133 8testbench/register_file_tb.v
-Z134 Ftestbench/register_file_tb.v
+Z150 w1796324517
+Z151 8testbench/register_file_tb.v
+Z152 Ftestbench/register_file_tb.v
 L0 3
 R7
 r1
 31
 o-O0
-Z135 !s100 Cdc0RJ8?^F?FGAkiA3iII0
-Z136 !s108 1796324530.267000
-Z137 !s107 testbench/register_file_tb.v|
-Z138 !s90 -reportprogress|300|testbench/register_file_tb.v|
+Z153 !s100 Cdc0RJ8?^F?FGAkiA3iII0
+Z154 !s108 1796324530.267000
+Z155 !s107 testbench/register_file_tb.v|
+Z156 !s90 -reportprogress|300|testbench/register_file_tb.v|
 !i10b 1
 !s85 0
 !s101 -O0
