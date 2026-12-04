@@ -32,7 +32,7 @@ The processor uses four instruction formats.
 Used for register-to-register arithmetic and logical operations.
 
 Instructions:
-ADD, SUB, MUL, AND, OR, XOR, NOT, SLL, SRL.
+ADD, SUB, MUL, AND, OR, XOR, NOT, SLL.
 
 | Bit Positions | Field | Width |
 |---|---|---|
@@ -136,7 +136,19 @@ All bits except the opcode must be zero.
 
 The R-Type instruction format uses a 3-bit function field, which supports a maximum of eight unique operations. Since our ISA requires nine ALU operations, SRL is assigned a separate primary opcode, `1010`, instead of using the R-Type function field.
 
-SRL does not use the R-Type function field. The Control Unit recognizes opcode `1010` and generates ALU control code `1000`, which selects the Shift Right Logical operation in the ALU.
+SRL uses a separate register-register instruction format with primary opcode `1010`. It does not use the R-Type function field.
+
+| Bit Positions | Field | Width |
+|---|---|---|
+| 15–12 | Opcode (`1010`) | 4 bits |
+| 11–9 | Rd | 3 bits |
+| 8–6 | Rs1 | 3 bits |
+| 5–3 | Rs2 | 3 bits |
+| 2–0 | Reserved (must be `000`) | 3 bits |
+
+The Control Unit recognizes opcode `1010` and generates ALU control code `1000`, which selects the Shift Right Logical operation in the ALU.
+
+The instruction decoder validates the reserved bits. An SRL instruction is valid only when bits `[2:0]` are `000`.
 
 
 Total supported instructions: 19.
