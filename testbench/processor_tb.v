@@ -344,6 +344,70 @@ module processor_tb;
         check(uut.u_data_memory.memory[23] == 16'd0,
               "Negative jump skipped instruction");
 
+                // =====================================
+        // TEST 5: MALFORMED INSTRUCTION CHECKS
+        // =====================================
+
+        $display("");
+        $display("================================");
+        $display("TEST 5: MALFORMED INSTRUCTIONS");
+        $display("================================");
+
+        // Initialize test program
+
+        uut.u_instruction_memory.memory[0] = 16'h1205; // ADDI R1,R0,5
+        uut.u_instruction_memory.memory[1] = 16'h1402; // ADDI R2,R0,2
+        uut.u_instruction_memory.memory[2] = 16'h1609; // ADDI R3,R0,9
+
+        uut.u_instruction_memory.memory[3] = 16'hA651; // Invalid SRL
+        uut.u_instruction_memory.memory[4] = 16'h3618; // STORE R3,[24]
+
+        uut.u_instruction_memory.memory[5] = 16'h8011; // Invalid JUMP
+        uut.u_instruction_memory.memory[6] = 16'h3219; // STORE R1,[25]
+
+        uut.u_instruction_memory.memory[7] = 16'hF001; // Invalid HALT
+        uut.u_instruction_memory.memory[8] = 16'h321A; // STORE R1,[26]
+
+        uut.u_instruction_memory.memory[9] = 16'hF000; // Valid HALT
+
+        processor_reset;
+
+        repeat (11) begin
+            @(posedge clk);
+            #1;
+
+          $display(
+            "PC=%0d | Instruction=%h | DecoderValid=%b | ControlValid=%b | EffectiveValid=%b | RegWrite=%b | MemWrite=%b | Halt=%b",
+            PC,
+            uut.instruction,
+            uut.valid_instruction,
+            uut.Valid_Instruction,
+            (uut.valid_instruction && uut.Valid_Instruction),
+            uut.Reg_Write,
+            uut.Mem_Write,
+            halted
+        );
+        end
+
+        #2;
+        check(uut.u_register_file.registers[3] == 16'd9,
+              "Malformed SRL did not modify register");
+
+        check(uut.u_data_memory.memory[24] == 16'd9,
+              "Execution continued after malformed SRL");
+
+        check(uut.u_data_memory.memory[25] == 16'd5,
+              "Malformed JUMP did not change PC");
+
+        check(uut.u_data_memory.memory[26] == 16'd5,
+              "Malformed HALT did not stop execution");
+
+        check(halted == 1'b1,
+              "Valid HALT executed after malformed instructions");
+
+        check(PC == 8'd9,
+              "PC held at valid HALT");
+
         // =====================================
         // FINAL RESULTS
         // =====================================

@@ -15,7 +15,7 @@ L0 1
 Z8 OV;L;10.1d;51
 r1
 31
-Z9 !s108 1796327880.297000
+Z9 !s108 1796397744.201000
 Z10 !s107 rtl/register_file.v|rtl/program_counter.v|rtl/processor_top.v|rtl/instruction_memory.v|rtl/instruction_decoder.v|rtl/immediate_generator.v|rtl/data_memory.v|rtl/control_unit.v|rtl/branch_unit.v|rtl/alu.v|
 Z11 !s90 -reportprogress|300|rtl/alu.v|rtl/branch_unit.v|rtl/control_unit.v|rtl/data_memory.v|rtl/immediate_generator.v|rtl/instruction_decoder.v|rtl/instruction_memory.v|rtl/processor_top.v|rtl/program_counter.v|rtl/register_file.v|
 o-O0
@@ -213,13 +213,12 @@ Z90 !s90 -reportprogress|300|testbench/immediate_generator_tb.v|
 !s85 0
 !s101 -O0
 vinstruction_decoder
-Z91 !s100 bk6LddFm48DJmg]8GO^HV3
-Z92 I?d<Ri[Jm^<;ZoE_;59H]C0
-Z93 VZe[`nZBQjPE=S^::JE?Ld0
+Z91 I=o5hOC?F:bec]M9nMR3Y;1
+Z92 VZe[`nZBQjPE=S^::JE?Ld0
 R4
-Z94 w1796326158
-Z95 8rtl/instruction_decoder.v
-Z96 Frtl/instruction_decoder.v
+Z93 w1796397724
+Z94 8rtl/instruction_decoder.v
+Z95 Frtl/instruction_decoder.v
 L0 1
 R8
 r1
@@ -229,6 +228,7 @@ R10
 R11
 o-O0
 !i10b 1
+Z96 !s100 o_I63hG7Gg@cCT:3E:RDT1
 !s85 0
 !s101 -O0
 vinstruction_memory
@@ -271,31 +271,30 @@ Z111 !s107 testbench/instruction_memory_tb.v|
 !s101 -O0
 vprocessor_tb
 !i10b 1
-!s100 bgh7=L<h[8F:l=U;0`lHW0
-IanAEDYcai82ITWFN:_:je3
-Z112 VA@=eDRFOlHj=73A@IeYY<2
+Z112 !s100 EFLZ_g6Z=n3ANGl@ZPXT?3
+Z113 Idz3ZAGD`LICL[hJJiie432
+Z114 VA@=eDRFOlHj=73A@IeYY<2
 R4
-w1796327868
-Z113 8testbench/processor_tb.v
-Z114 Ftestbench/processor_tb.v
+Z115 w1796397241
+Z116 8testbench/processor_tb.v
+Z117 Ftestbench/processor_tb.v
 L0 3
 R8
 r1
 !s85 0
 31
-!s108 1796327880.461000
+!s108 1796397744.369000
 !s107 testbench/processor_tb.v|
-Z115 !s90 -reportprogress|300|testbench/processor_tb.v|
+Z118 !s90 -reportprogress|300|testbench/processor_tb.v|
 !s101 -O0
 o-O0
 vprocessor_top
-Z116 !s100 @1hVZU2>:5WC;]J?^^Hf^1
-Z117 Ib7Yi<JM6<e_zRA]gMddX^3
-Z118 V[j=[[zI6C=X]C[Th0hIVF0
+Z119 Im1WA5<@V3Sm4?3ilQo_3C3
+Z120 V[j=[[zI6C=X]C[Th0hIVF0
 R4
-Z119 w1796327581
-Z120 8rtl/processor_top.v
-Z121 Frtl/processor_top.v
+Z121 w1796397721
+Z122 8rtl/processor_top.v
+Z123 Frtl/processor_top.v
 L0 1
 R8
 r1
@@ -305,16 +304,17 @@ R10
 R11
 o-O0
 !i10b 1
+Z124 !s100 h@gH4bJZElgTF=73NC<Xa3
 !s85 0
 !s101 -O0
 vprogram_counter
-Z122 !s100 BZ@:ni;81b9W8;Z1Ggd>^1
-Z123 I6l[^mAQLF@ffLMAR4fO3S3
-Z124 V74:Td2m`Ch:F`ZFQzUZPo0
+Z125 !s100 BZ@:ni;81b9W8;Z1Ggd>^1
+Z126 I6l[^mAQLF@ffLMAR4fO3S3
+Z127 V74:Td2m`Ch:F`ZFQzUZPo0
 R4
-Z125 w1796324991
-Z126 8rtl/program_counter.v
-Z127 Frtl/program_counter.v
+Z128 w1796324991
+Z129 8rtl/program_counter.v
+Z130 Frtl/program_counter.v
 L0 1
 R8
 r1
@@ -327,32 +327,32 @@ o-O0
 !s85 0
 !s101 -O0
 vprogram_counter_tb
-Z128 IZKXU`AlRzz^N;UXRVeH[M0
-Z129 V`l?Fz^4@?A:fhMRi2^TU=1
+Z131 IZKXU`AlRzz^N;UXRVeH[M0
+Z132 V`l?Fz^4@?A:fhMRi2^TU=1
 R4
-Z130 w1796325037
-Z131 8testbench/program_counter_tb.v
-Z132 Ftestbench/program_counter_tb.v
+Z133 w1796325037
+Z134 8testbench/program_counter_tb.v
+Z135 Ftestbench/program_counter_tb.v
 L0 3
 R8
 r1
 31
 o-O0
-Z133 !s100 M^fX8f[NnoAQT]><?LEA31
-Z134 !s108 1796325052.138000
-Z135 !s107 testbench/program_counter_tb.v|
-Z136 !s90 -reportprogress|300|testbench/program_counter_tb.v|
+Z136 !s100 M^fX8f[NnoAQT]><?LEA31
+Z137 !s108 1796325052.138000
+Z138 !s107 testbench/program_counter_tb.v|
+Z139 !s90 -reportprogress|300|testbench/program_counter_tb.v|
 !i10b 1
 !s85 0
 !s101 -O0
 vregister_file
-Z137 !s100 ;A11PzUj<Mifn@7zcWHNc2
-Z138 IZQI<H3ESEdfc[Ao]?Ee;A2
-Z139 VJLW@Qg7nk[:<2dOl^Ubj_0
+Z140 !s100 ;A11PzUj<Mifn@7zcWHNc2
+Z141 IZQI<H3ESEdfc[Ao]?Ee;A2
+Z142 VJLW@Qg7nk[:<2dOl^Ubj_0
 R4
-Z140 w1796324508
-Z141 8rtl/register_file.v
-Z142 Frtl/register_file.v
+Z143 w1796324508
+Z144 8rtl/register_file.v
+Z145 Frtl/register_file.v
 L0 1
 R8
 r1
@@ -365,21 +365,21 @@ o-O0
 !s85 0
 !s101 -O0
 vregister_file_tb
-Z143 IN:k<YZc3BL]Y9T_O>fSXZ3
-Z144 VR6ACYM4@gZDlQl2?:SEBC3
+Z146 IN:k<YZc3BL]Y9T_O>fSXZ3
+Z147 VR6ACYM4@gZDlQl2?:SEBC3
 R4
-Z145 w1796324517
-Z146 8testbench/register_file_tb.v
-Z147 Ftestbench/register_file_tb.v
+Z148 w1796324517
+Z149 8testbench/register_file_tb.v
+Z150 Ftestbench/register_file_tb.v
 L0 3
 R8
 r1
 31
 o-O0
-Z148 !s100 Cdc0RJ8?^F?FGAkiA3iII0
-Z149 !s108 1796324530.267000
-Z150 !s107 testbench/register_file_tb.v|
-Z151 !s90 -reportprogress|300|testbench/register_file_tb.v|
+Z151 !s100 Cdc0RJ8?^F?FGAkiA3iII0
+Z152 !s108 1796324530.267000
+Z153 !s107 testbench/register_file_tb.v|
+Z154 !s90 -reportprogress|300|testbench/register_file_tb.v|
 !i10b 1
 !s85 0
 !s101 -O0

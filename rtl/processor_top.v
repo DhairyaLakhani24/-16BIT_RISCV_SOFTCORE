@@ -15,7 +15,14 @@ module processor_top (
     wire [2:0] rd, rs1, rs2, funct;
     wire [5:0] immediate;
     wire [8:0] jump_immediate;
+
     wire valid_instruction;
+    wire Valid_Instruction;
+
+    wire instruction_valid;
+
+    assign instruction_valid =
+        valid_instruction && Valid_Instruction;
 
     wire [15:0] read_data1, read_data2;
     wire [15:0] immediate_extended;
@@ -37,7 +44,6 @@ module processor_top (
     wire Jump;
     wire JAL;
     wire Halt;
-    wire Valid_Instruction;
 
     wire Branch_Taken;
 
@@ -57,25 +63,27 @@ module processor_top (
     // REGISTER ADDRESS SELECTION
     // =====================================
 
-    // Branch and STORE instructions use
-    // instruction[11:9] and instruction[8:6].
+    assign read_register1 =
+        Branch ? rd : rs1;
 
-   assign read_register1 =
-    Branch ? rd : rs1;
-
-   assign read_register2 =
-    Branch ? rs1 :
-    (opcode == 4'b0011) ? rd : rs2;
+    assign read_register2 =
+        Branch ? rs1 :
+        (opcode == 4'b0011) ? rd : rs2;
 
     // =====================================
-    // PROGRAM COUNTER
+    // PROGRAM COUNTER CONTROL
     // =====================================
 
     assign pc_write =
-        !halted && !(Halt && Valid_Instruction);
+        !halted && !(Halt && instruction_valid);
+
+    // Only a valid branch or valid jump
+    // is allowed to redirect the PC.
 
     assign pc_branch =
-        Jump || Branch_Taken;
+        !halted &&
+        instruction_valid &&
+        (Jump || (Branch && Branch_Taken));
 
     // =====================================
     // INSTRUCTION MEMORY
@@ -140,7 +148,12 @@ module processor_top (
 
         .write_reg(rd),
         .write_data(write_back_data),
-        .reg_write(Reg_Write && Valid_Instruction && !halted),
+
+        .reg_write(
+            Reg_Write &&
+            instruction_valid &&
+            !halted
+        ),
 
         .read_data1(read_data1),
         .read_data2(read_data2)
@@ -182,8 +195,17 @@ module processor_top (
         .clk(clk),
         .reset(reset),
 
-        .Mem_Read(Mem_Read && Valid_Instruction),
-        .Mem_Write(Mem_Write && Valid_Instruction && !halted),
+        .Mem_Read(
+            Mem_Read &&
+            instruction_valid &&
+            !halted
+        ),
+
+        .Mem_Write(
+            Mem_Write &&
+            instruction_valid &&
+            !halted
+        ),
 
         .address(alu_result[7:0]),
         .write_data(read_data2),
@@ -197,7 +219,13 @@ module processor_top (
     branch_unit u_branch_unit (
         .A(read_data1),
         .B(read_data2),
-        .Branch(Branch && Valid_Instruction && !halted),
+
+        .Branch(
+            Branch &&
+            instruction_valid &&
+            !halted
+        ),
+
         .Branch_Type(Branch_Type),
         .Branch_Taken(Branch_Taken)
     );
@@ -206,17 +234,15 @@ module processor_top (
     // BRANCH / JUMP ADDRESS CALCULATION
     // =====================================
 
-    // Branch uses signed 6-bit immediate.
-    // Jump and JAL use signed 9-bit immediate.
-
     assign pc_offset =
-        (Jump) ? jump_immediate[7:0] :
-                 immediate_extended[7:0];
+        Jump ? jump_immediate[7:0] :
+               immediate_extended[7:0];
 
-    assign branch_address = PC + 8'd1 + pc_offset;
+    assign branch_address =
+        PC + 8'd1 + pc_offset;
 
     // =====================================
-    // PROGRAM COUNTER UPDATE
+    // PROGRAM COUNTER
     // =====================================
 
     program_counter u_program_counter (
@@ -242,10 +268,13 @@ module processor_top (
     // =====================================
 
     always @(posedge clk) begin
+
         if (reset)
             halted <= 1'b0;
-        else if (Halt && Valid_Instruction)
+
+        else if (Halt && instruction_valid)
             halted <= 1'b1;
+
     end
 
 endmodule
